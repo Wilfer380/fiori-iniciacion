@@ -1,0 +1,54 @@
+{
+  "Invoices": [
+    {
+      "ShipName": "Alfreds Futterkiste",
+      "Country": "Germany",
+      "ExtendedPrice": 878.00
+    },
+    {
+      "ShipName": "Around the Horn",
+      "Country": "UK",
+      "ExtendedPrice": 60.00
+    },
+    {
+      "ShipName": "Antonio Moreno Taquería",
+      "Country": "Mexico",
+      "ExtendedPrice": 270.00
+    },
+    {
+      "ShipName": "Berglunds snabbköp",
+      "Country": "Sweden",
+      "ExtendedPrice": 825.00
+    },
+    {
+      "ShipName": "Blauer See Delikatessen",
+      "Country": "Germany",
+      "ExtendedPrice": 91.20
+    },
+    {
+      "ShipName": "Bottom-Dollar Markets",
+      "Country": "Canada",
+      "ExtendedPrice": 430.00
+    },
+    {
+      "ShipName": "Drachenblut Delikatessen",
+      "Country": "Germany",
+      "ExtendedPrice": 380.00
+    },
+    {
+      "ShipName": "Ernst Handel",
+      "Country": "Austria",
+      "ExtendedPrice": 503.50
+    },
+    {
+      "ShipName": "Folk och fä HB",
+      "Country": "Sweden",
+      "ExtendedPrice": 20.80
+    },
+    {
+      "ShipName": "Queen Cozinha",
+      "Country": "Brazil",
+      "ExtendedPrice": 120.00
+    }
+  ]
+}

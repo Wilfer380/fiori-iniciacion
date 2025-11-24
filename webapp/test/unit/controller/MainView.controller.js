@@ -1,7 +1,7 @@
 /*global QUnit*/
 
 sap.ui.define([
-	"logaligroup/invoices/controller/MainView.controller"
+	"logaligroup/project1/controller/MainView.controller"
 ], function (Controller) {
 	"use strict";
 

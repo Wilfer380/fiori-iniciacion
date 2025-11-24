@@ -1,5 +1,5 @@
 sap.ui.define([
-	"logaligroup/invoices/test/unit/controller/MainView.controller"
+	"logaligroup/project1/test/unit/controller/MainView.controller"
 ], function () {
 	"use strict";
 });

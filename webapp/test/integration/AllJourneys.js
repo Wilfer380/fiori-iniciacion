@@ -7,7 +7,7 @@ sap.ui.define([
 
 	Opa5.extendConfig({
 		arrangements: new Startup(),
-		viewNamespace: "logaligroup.invoices.view.",
+		viewNamespace: "logaligroup.project1.view.",
 		autoWait: true
 	});
 });

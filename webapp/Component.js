@@ -1,26 +1,29 @@
 sap.ui.define([
     "sap/ui/core/UIComponent",
-    "logaligroup/invoices/model/models"
-], (UIComponent, models) => {
+    "sap/ui/Device",
+    "logaligroup/project1/model/models"
+], function (UIComponent, Device, models) {
     "use strict";
 
-    return UIComponent.extend("logaligroup.invoices.Component", {
+    return UIComponent.extend("logaligroup.project1.Component", {
+
         metadata: {
-            manifest: "json",
-            interfaces: [
-                "sap.ui.core.IAsyncContentCreation"
-            ]
+            manifest: "json"
         },
 
-        init() {
-            // call the base component's init function
+        init: function () {
+            // Llama al init del componente base
             UIComponent.prototype.init.apply(this, arguments);
 
-            // set the device model
+            // Habilita el enrutamiento
+            this.getRouter().initialize();
+
+            // Modelo del dispositivo
             this.setModel(models.createDeviceModel(), "device");
 
-            // enable routing
-            this.getRouter().initialize();
+            // 🔹 Modelo de facturas SIMULADO como modelo por defecto
+            var oInvoicesModel = models.createInvoicesModel();
+            this.setModel(oInvoicesModel);   // SIN nombre => modelo por defecto
         }
     });
 });
